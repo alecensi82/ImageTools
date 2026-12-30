@@ -26,6 +26,7 @@ ImageTools unisce in un'unica app il **ridimensionamento** e l'**ottimizzazione*
 - **Filigrana** con un'immagine in 9 posizioni o a tutto schermo
 - **Ottimizza** PNG, JPEG, GIF e SVG con OxiPNG, Zopfli, pngquant, JPEGOptim, MozJPEG, Gifsicle, svgcleaner e altri, senza perdita o con perdita controllata
 - **Esporta** in una cartella a scelta (ricreando le sottocartelle) oppure sovrascrivendo gli originali
+- **Da Apple Note**: clicca la freccia su un'immagine in una nota, scegli ImageTools e la ottimizzi senza uscire dalla nota
 - Italiano e inglese, tema chiaro/scuro, colore di evidenziazione a scelta, statistiche dello spazio risparmiato
 - **Aggiornamenti automatici** da questa pagina
 
@@ -43,6 +44,7 @@ ImageTools combines image **resizing** and **optimization** in one app: drop ima
 - Copy metadata, add artist and copyright, set DPI, add an image watermark
 - Lossless or lossy optimization of PNG, JPEG, GIF and SVG with a chain of specialised open source tools
 - Export to a folder (subfolders are recreated) or overwrite the originals
+- From Apple Notes: click the arrow on an image in a note, choose ImageTools and optimize it without leaving the note
 - Italian and English, light/dark theme, accent colours, space-saved statistics
 - Automatic updates from this page
 
