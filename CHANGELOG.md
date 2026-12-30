@@ -1,5 +1,9 @@
 # Novità di ImageTools
 
+## 1.3
+- Nuova azione **ImageTools** per le immagini in Note: dal menu dell'immagine la ottimizzi (o la ridimensioni e ottimizzi) con le tue impostazioni e la sostituisci nella nota
+- Nuova sezione della guida «Dalle note di Apple»
+
 ## 1.2
 - Testi dell'app, guida e informazioni riscritti e semplificati
 
